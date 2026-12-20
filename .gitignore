@@ -1,1 +1,30 @@
 .ds
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies, build output, and test artifacts
+node_modules/
+dist/
+build/
+coverage/
+
+# Deployment and tool caches
+.firebase/
+.wrangler/
+.vercel/
+
+# Logs and editor temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.swp
+*.swo
