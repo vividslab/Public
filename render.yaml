@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vivids-lab
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
